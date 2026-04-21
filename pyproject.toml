@@ -10,6 +10,7 @@ dependencies = [
     "langchain-groq>=1.1.2",
     "langchain-tavily>=0.2.18",
     "langgraph>=1.1.6",
+    "langgraph-cli[inmem]>=0.4.23",
     "langsmith>=0.7.32",
     "python-dotenv>=1.2.2",
 ]
